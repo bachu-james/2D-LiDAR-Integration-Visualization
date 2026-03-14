@@ -1,4 +1,4 @@
-# lidar_rviz_viewer
+   # lidar_rviz_viewer
 
 Minimal ROS 2 package for visualizing 360-degree `LaserScan` data from an RPLIDAR A1M8 in RViz.
 
@@ -6,6 +6,10 @@ This repository is intentionally simple:
 - it does not start the lidar driver
 - it only opens `rviz2` with a ready-made scan display
 - it works for ROS 2 Humble and ROS 2 Jazzy
+
+## Project Video 
+Video Link : https://www.youtube.com/watch?v=qseX4q27nQI
+
 
 ## Features
 
